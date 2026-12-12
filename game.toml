@@ -1,0 +1,29 @@
+# game.toml - Time Twist: Rekishi no Katasumi de... (Famicom Disk System, 1991)
+#             with the Time Twist English Translation v1.1
+#
+# Disk image: the translation's combined four-side image (raw, 262,000 bytes):
+# Zenpen (Part 1) sides A and B, then Kouhen (Part 2) sides A and B. setup.sh
+# checks it and copies it to TimeTwist.fds beside this file; README.md lists
+# the exact inputs. Neither the image nor the BIOS is part of this repository.
+#
+# FDS titles build on fdsrecomp's cycle backend. The real BIOS (recompiled from
+# your disksys.rom) drives the modelled RAM Adapter and drive, and every PRG
+# file of all four sides is compiled ahead of time at its load address as a
+# guarded RAM view. Code that no view covers runs on the interpreter.
+#
+# hle: "auto-swap" turns the disk to the side the game asks the BIOS for. Time
+# Twist moves between the Zenpen disk (ID "TT1") and the Kouhen disk ("TT2") and
+# between their sides, so without it the player turns the disk by hand with the
+# Disk button. "fast-load" runs disk loads without pacing; the game sees the
+# same frames either way. The player can switch both off in the in-game menu.
+
+[game]
+name           = "Time Twist: Rekishi no Katasumi de..."
+output_prefix  = "time-twist-fds"
+cycle_accurate = true
+fds            = true
+
+[fds]
+image = "TimeTwist.fds"
+bios  = "bios/disksys.rom"
+hle   = "auto-swap,fast-load"

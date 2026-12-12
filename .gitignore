@@ -1,0 +1,34 @@
+# Build output (contains code generated from your disk image and BIOS)
+/build*/
+release*/
+generated/
+
+# Game data - never commit: disk images, the BIOS, saves, states, captures
+*.fds
+*.FDS
+*.qd
+*.zip
+*.bps
+*.ips
+*.nes
+bios/*.rom
+bios/*.ROM
+saves/
+*.fdssave
+*.state
+*.sav
+cyc_seeds*.txt
+cyc_captures*.txt
+!tools/cyc_seeds.txt
+*.png
+
+# Runtime files written beside the executable
+diagnostics/
+config.ini
+rom.cfg
+*.log
+__pycache__/
+
+# macOS metadata
+._*
+.DS_Store
