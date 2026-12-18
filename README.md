@@ -25,7 +25,12 @@ Your disks and BIOS are build inputs only. This repository contains no game data
 
 ## What you need
 
+There are no download links for any of these. Dump them from disks and hardware you own.
+
 ### 1. The original Japanese disks
+
+Your own dumps of both Disk Cards of the Japanese release, *Time Twist: Rekishi no Katasumi de...*: Zenpen (Part 1)
+and Kouhen (Part 2), each a double-sided disk. Use them as dumped, untranslated.
 
 Raw images of 131,000 bytes (two sides of 65,500). A 16-byte fwNES header (`FDS\x1a`) is accepted and removed.
 
@@ -51,7 +56,7 @@ It then runs `TimeTwistPatcher.py --four-side-only` on your disks and accepts on
 
 ### 3. The FDS BIOS
 
-`disksys.rom` (any file name): 8,192 bytes, CRC32 `5E607DCF`, SHA-1 `57fe1bdee955bb48d357e463ccbf129496930b62`.
+The Famicom Disk System BIOS, dumped from your own Disk System RAM adapter: `disksys.rom` (any file name): 8,192 bytes, CRC32 `5E607DCF`, SHA-1 `57fe1bdee955bb48d357e463ccbf129496930b62`.
 
 ## Requirements
 
